@@ -1,6 +1,3 @@
-[submodule "bot-wa"]
-	path = bot-wa
-	url = https://github.com/nasgunawann/wa-bot-iot.git
 [submodule "esp32-firmware"]
 	path = esp32-firmware
 	url = https://github.com/nasgunawann/esp32firm-waterpump-iot
